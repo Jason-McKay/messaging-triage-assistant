@@ -82,6 +82,12 @@ model call is made: there is nothing to explain.
 
 ## Demo
 
+![Abridged POST /api/triage output after the seeded demo: six failure groups from notification-platform and message-inspector, a code-written summary, and diagnoses with probable cause, evidence, and suggested next step](docs/images/triage-demo-output.svg)
+
+_What `POST /api/triage` returns after `demo/seed`. The preview is abridged: NP-3's gathered
+error is cut, and only NP-1 and MI-2 are shown in full. The summary is written by code from
+the group ids and counts._
+
 Runs both systems from their own repositories, unmodified, and seeds failures for the triage
 to find. Needs Docker with Compose 2.24 or later, and both repositories cloned next to this
 one (or `NP_DIR` and `MI_DIR` pointing at them). Each script has a `.sh` and a `.ps1` twin.
